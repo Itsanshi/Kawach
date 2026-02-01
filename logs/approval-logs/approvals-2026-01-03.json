@@ -1,0 +1,29 @@
+[
+  {
+    "request_id": "req_17218011_1767460255148000",
+    "decision": "approved",
+    "timestamp": "2026-01-03T20:26:50.019276",
+    "admin_id": "01",
+    "admin_notes": "This rule has been approved",
+    "waf_type": "nginx",
+    "rule_id": "nginx_req_17218011_1767460255148000",
+    "rule_file": "/logs/generated-rules/nginx/2026-01-03/req_17218011_1767460255148000_nginx_req_17218011_1767460255148000.conf",
+    "approved_rule_file": "/logs/approved-rules/nginx/req_17218011_1767460255148000_nginx_req_17218011_1767460255148000.conf",
+    "rejected_rule_file": null,
+    "anomaly_score": 0.8999999999999999,
+    "reasons": [
+      "High path entropy (4.16)",
+      "Long query string (14)"
+    ],
+    "features": {
+      "path_entropy": 4.1619781796795525,
+      "query_length": 14,
+      "header_count": 10,
+      "ua_length": 21,
+      "body_length": 0,
+      "is_tls": 0,
+      "dst_port": 8080,
+      "client_ip": "172.18.0.10"
+    }
+  }
+]

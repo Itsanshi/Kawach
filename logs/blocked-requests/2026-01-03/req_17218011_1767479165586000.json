@@ -1,0 +1,1 @@
+{"full_url":"http:\/\/localhost\/api\/products","method":"GET","uri":"\/api\/products","prediction":"phishing","request_id":"req_17218011_1767479165586000","timestamp":"2026-01-03 22:26:05","client_ip":"172.18.0.11","model":"phishing_rf_model","reason":"phishing_url_detected","confidence":0.87666666666667}

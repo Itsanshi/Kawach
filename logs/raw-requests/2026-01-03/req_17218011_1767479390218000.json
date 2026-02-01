@@ -1,0 +1,24 @@
+{
+  "body_length": 0,
+  "headers": {
+    "connection": "close",
+    "host": "localhost",
+    "pragma": "",
+    "cache-control": "",
+    "accept": "application/json",
+    "accept-encoding": "gzip, deflate, br",
+    "content-length": "",
+    "accept-charset": "",
+    "user-agent": "PostmanRuntime/7.37.3",
+    "accept-language": "",
+    "cookie": "",
+    "content-type": ""
+  },
+  "client_ip": "172.18.0.11",
+  "timestamp": "2026-01-03 22:29:50",
+  "uri": "/api/users?page=1&limit=10",
+  "method": "GET",
+  "body": "",
+  "request_id": "req_17218011_1767479390218000",
+  "classification": "anomalous"
+}

@@ -1,0 +1,47 @@
+# Logs directory - exclude actual log files but keep structure
+# logs/zeek-logs/*.log
+# logs/zeek-logs/*.json
+# logs/blocked-requests/**/*.json
+# logs/correlated/**/*.json
+# logs/rule-generation-queue/**/*.json
+# logs/generated-rules/**/*.conf
+# logs/approved-rules/**/*.conf
+# logs/rejected-rules/**/*.conf
+
+# Keep directory structure
+!logs/zeek-logs/.gitkeep
+!logs/blocked-requests/.gitkeep
+!logs/correlated/.gitkeep
+!logs/rule-generation-queue/.gitkeep
+!logs/generated-rules/.gitkeep
+!logs/approved-rules/.gitkeep
+!logs/rejected-rules/.gitkeep
+
+# Docker volumes
+.volumes/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.venv
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db

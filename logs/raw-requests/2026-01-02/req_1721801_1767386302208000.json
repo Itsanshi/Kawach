@@ -1,0 +1,24 @@
+{
+  "body_length": 0,
+  "headers": {
+    "pragma": "",
+    "cache-control": "",
+    "accept": "*/*",
+    "accept-encoding": "gzip, deflate",
+    "accept-charset": "",
+    "content-length": "",
+    "accept-language": "",
+    "host": "localhost:8080",
+    "cookie": "",
+    "content-type": "",
+    "user-agent": "python-requests/2.32.3",
+    "connection": "keep-alive"
+  },
+  "client_ip": "172.18.0.1",
+  "timestamp": "2026-01-02 20:38:22",
+  "uri": "/?search=%3Cscript%3Ealert('xss')%3C/script%3E",
+  "method": "GET",
+  "body": "",
+  "request_id": "req_1721801_1767386302208000",
+  "classification": "anomalous"
+}

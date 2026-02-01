@@ -1,0 +1,44 @@
+{
+  "request_id": "req_1721808_1766905267574000",
+  "timestamp": "2025-12-28T07:01:07.579818",
+  "rrsi_features": {
+    "path_entropy": 3.9679005923360204,
+    "query_length": 87,
+    "header_count": 8,
+    "ua_length": 18,
+    "body_length": 0,
+    "is_tls": 0,
+    "dst_port": 8080
+  },
+  "zeek_features": {
+    "duration": 0.125,
+    "total_fwd_packets": 5,
+    "total_backward_packets": 4,
+    "total_length_of_fwd_packets": 356,
+    "total_length_of_bwd_packets": 289,
+    "fwd_packet_length_max": 98.0,
+    "fwd_packet_length_min": 45.0,
+    "fwd_packet_length_mean": 71.2,
+    "fwd_packet_length_std": 21.5,
+    "flow_iat_mean": 0.015,
+    "flow_iat_std": 0.008
+  },
+  "anomaly_score": 0.90,
+  "reasons": ["High path entropy (3.97)", "Long query string (87)"],
+  "request_context": {
+    "method": "GET",
+    "uri": "/admin?param1=aaa&param2=bbb&param3=ccc&param4=ddd&param5=eee&param6=fff&param7=ggg&param8=hhh",
+    "host": "localhost:8443",
+    "client_ip": "172.18.0.1",
+    "user_agent": "Suspicious-Bot/1.0"
+  },
+  "status": "pending_rule_generation",
+  "rule_metadata": {
+    "rule_id": null,
+    "waf_type": "modsecurity",
+    "generated_at": null,
+    "approved_at": null,
+    "deployed_at": null,
+    "admin_notes": ""
+  }
+}

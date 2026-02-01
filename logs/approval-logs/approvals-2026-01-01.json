@@ -1,0 +1,496 @@
+[
+  {
+    "request_id": "req_1721809_1767278259660000",
+    "decision": "approved",
+    "timestamp": "2026-01-01T18:19:16.818853",
+    "admin_id": "ADM_001",
+    "admin_notes": "Custom admin notes here",
+    "waf_type": null,
+    "rule_id": null,
+    "rule_file": null,
+    "approved_rule_file": null,
+    "rejected_rule_file": null,
+    "anomaly_score": 0.8999999999999999,
+    "reasons": [
+      "High path entropy (5.71)",
+      "Long query string (66)"
+    ],
+    "features": {
+      "path_entropy": 5.710498728835025,
+      "query_length": 66,
+      "header_count": 9,
+      "ua_length": 10,
+      "body_length": 0,
+      "is_tls": 0,
+      "dst_port": 8080
+    }
+  },
+  {
+    "request_id": "req_1721809_1767278259660000",
+    "decision": "approved",
+    "timestamp": "2026-01-01T18:21:14.229865",
+    "admin_id": "ADM_001",
+    "admin_notes": "Custom admin notes here",
+    "waf_type": null,
+    "rule_id": null,
+    "rule_file": null,
+    "approved_rule_file": null,
+    "rejected_rule_file": null,
+    "anomaly_score": 0.8999999999999999,
+    "reasons": [
+      "High path entropy (5.71)",
+      "Long query string (66)"
+    ],
+    "features": {
+      "path_entropy": 5.710498728835025,
+      "query_length": 66,
+      "header_count": 9,
+      "ua_length": 10,
+      "body_length": 0,
+      "is_tls": 0,
+      "dst_port": 8080
+    }
+  },
+  {
+    "request_id": "req_1721809_1767278259660000",
+    "decision": "approved",
+    "timestamp": "2026-01-01T18:23:36.908738",
+    "admin_id": "ADM_001",
+    "admin_notes": "Custom admin notes here",
+    "waf_type": null,
+    "rule_id": null,
+    "rule_file": null,
+    "approved_rule_file": null,
+    "rejected_rule_file": null,
+    "anomaly_score": 0.8999999999999999,
+    "reasons": [
+      "High path entropy (5.71)",
+      "Long query string (66)"
+    ],
+    "features": {
+      "path_entropy": 5.710498728835025,
+      "query_length": 66,
+      "header_count": 9,
+      "ua_length": 10,
+      "body_length": 0,
+      "is_tls": 0,
+      "dst_port": 8080
+    }
+  },
+  {
+    "request_id": "req_1721809_1767278259660000",
+    "decision": "approved",
+    "timestamp": "2026-01-01T18:25:41.657157",
+    "admin_id": "ADM_001",
+    "admin_notes": "Custom admin notes here",
+    "waf_type": null,
+    "rule_id": null,
+    "rule_file": null,
+    "approved_rule_file": null,
+    "rejected_rule_file": null,
+    "anomaly_score": 0.8999999999999999,
+    "reasons": [
+      "High path entropy (5.71)",
+      "Long query string (66)"
+    ],
+    "features": {
+      "path_entropy": 5.710498728835025,
+      "query_length": 66,
+      "header_count": 9,
+      "ua_length": 10,
+      "body_length": 0,
+      "is_tls": 0,
+      "dst_port": 8080
+    }
+  },
+  {
+    "request_id": "req_1721809_1767278259660000",
+    "decision": "approved",
+    "timestamp": "2026-01-01T18:25:52.656778",
+    "admin_id": "ADM_001",
+    "admin_notes": "Custom admin notes here",
+    "waf_type": null,
+    "rule_id": null,
+    "rule_file": null,
+    "approved_rule_file": null,
+    "rejected_rule_file": null,
+    "anomaly_score": 0.8999999999999999,
+    "reasons": [
+      "High path entropy (5.71)",
+      "Long query string (66)"
+    ],
+    "features": {
+      "path_entropy": 5.710498728835025,
+      "query_length": 66,
+      "header_count": 9,
+      "ua_length": 10,
+      "body_length": 0,
+      "is_tls": 0,
+      "dst_port": 8080
+    }
+  },
+  {
+    "request_id": "req_1721809_1767278259660000",
+    "decision": "approved",
+    "timestamp": "2026-01-01T18:28:43.007604",
+    "admin_id": "ADM_001",
+    "admin_notes": "Custom admin notes here",
+    "waf_type": null,
+    "rule_id": null,
+    "rule_file": null,
+    "approved_rule_file": null,
+    "rejected_rule_file": null,
+    "anomaly_score": 0.8999999999999999,
+    "reasons": [
+      "High path entropy (5.71)",
+      "Long query string (66)"
+    ],
+    "features": {
+      "path_entropy": 5.710498728835025,
+      "query_length": 66,
+      "header_count": 9,
+      "ua_length": 10,
+      "body_length": 0,
+      "is_tls": 0,
+      "dst_port": 8080
+    }
+  },
+  {
+    "request_id": "req_1721809_1767278259660000",
+    "decision": "approved",
+    "timestamp": "2026-01-01T18:29:01.685629",
+    "admin_id": "ADM_001",
+    "admin_notes": "Custom admin notes here",
+    "waf_type": null,
+    "rule_id": null,
+    "rule_file": null,
+    "approved_rule_file": null,
+    "rejected_rule_file": null,
+    "anomaly_score": 0.8999999999999999,
+    "reasons": [
+      "High path entropy (5.71)",
+      "Long query string (66)"
+    ],
+    "features": {
+      "path_entropy": 5.710498728835025,
+      "query_length": 66,
+      "header_count": 9,
+      "ua_length": 10,
+      "body_length": 0,
+      "is_tls": 0,
+      "dst_port": 8080
+    }
+  },
+  {
+    "request_id": "req_1721809_1767278259660000",
+    "decision": "approved",
+    "timestamp": "2026-01-01T18:29:32.657596",
+    "admin_id": "ADM_001",
+    "admin_notes": "Custom admin notes here",
+    "waf_type": null,
+    "rule_id": null,
+    "rule_file": null,
+    "approved_rule_file": null,
+    "rejected_rule_file": null,
+    "anomaly_score": 0.8999999999999999,
+    "reasons": [
+      "High path entropy (5.71)",
+      "Long query string (66)"
+    ],
+    "features": {
+      "path_entropy": 5.710498728835025,
+      "query_length": 66,
+      "header_count": 9,
+      "ua_length": 10,
+      "body_length": 0,
+      "is_tls": 0,
+      "dst_port": 8080
+    }
+  },
+  {
+    "request_id": "req_1721809_1767278259660000",
+    "decision": "approved",
+    "timestamp": "2026-01-01T18:31:00.775986",
+    "admin_id": "local",
+    "admin_notes": "test",
+    "waf_type": null,
+    "rule_id": null,
+    "rule_file": null,
+    "approved_rule_file": null,
+    "rejected_rule_file": null,
+    "anomaly_score": 0.8999999999999999,
+    "reasons": [
+      "High path entropy (5.71)",
+      "Long query string (66)"
+    ],
+    "features": {
+      "path_entropy": 5.710498728835025,
+      "query_length": 66,
+      "header_count": 9,
+      "ua_length": 10,
+      "body_length": 0,
+      "is_tls": 0,
+      "dst_port": 8080
+    }
+  },
+  {
+    "request_id": "req_1721809_1767278259660000",
+    "decision": "approved",
+    "timestamp": "2026-01-01T18:31:10.824426",
+    "admin_id": "local",
+    "admin_notes": "test",
+    "waf_type": null,
+    "rule_id": null,
+    "rule_file": null,
+    "approved_rule_file": null,
+    "rejected_rule_file": null,
+    "anomaly_score": 0.8999999999999999,
+    "reasons": [
+      "High path entropy (5.71)",
+      "Long query string (66)"
+    ],
+    "features": {
+      "path_entropy": 5.710498728835025,
+      "query_length": 66,
+      "header_count": 9,
+      "ua_length": 10,
+      "body_length": 0,
+      "is_tls": 0,
+      "dst_port": 8080
+    }
+  },
+  {
+    "request_id": "req_1721809_1767278259660000",
+    "decision": "approved",
+    "timestamp": "2026-01-01T18:31:18.604336",
+    "admin_id": "local",
+    "admin_notes": "test",
+    "waf_type": null,
+    "rule_id": null,
+    "rule_file": null,
+    "approved_rule_file": null,
+    "rejected_rule_file": null,
+    "anomaly_score": 0.8999999999999999,
+    "reasons": [
+      "High path entropy (5.71)",
+      "Long query string (66)"
+    ],
+    "features": {
+      "path_entropy": 5.710498728835025,
+      "query_length": 66,
+      "header_count": 9,
+      "ua_length": 10,
+      "body_length": 0,
+      "is_tls": 0,
+      "dst_port": 8080
+    }
+  },
+  {
+    "request_id": "req_1721809_1767278259660000",
+    "decision": "approved",
+    "timestamp": "2026-01-01T18:31:38.696408",
+    "admin_id": "local",
+    "admin_notes": "test",
+    "waf_type": null,
+    "rule_id": null,
+    "rule_file": null,
+    "approved_rule_file": null,
+    "rejected_rule_file": null,
+    "anomaly_score": 0.8999999999999999,
+    "reasons": [
+      "High path entropy (5.71)",
+      "Long query string (66)"
+    ],
+    "features": {
+      "path_entropy": 5.710498728835025,
+      "query_length": 66,
+      "header_count": 9,
+      "ua_length": 10,
+      "body_length": 0,
+      "is_tls": 0,
+      "dst_port": 8080
+    }
+  },
+  {
+    "request_id": "req_1721809_1767278259660000",
+    "decision": "approved",
+    "timestamp": "2026-01-01T18:31:47.076381",
+    "admin_id": "local",
+    "admin_notes": "test",
+    "waf_type": null,
+    "rule_id": null,
+    "rule_file": null,
+    "approved_rule_file": null,
+    "rejected_rule_file": null,
+    "anomaly_score": 0.8999999999999999,
+    "reasons": [
+      "High path entropy (5.71)",
+      "Long query string (66)"
+    ],
+    "features": {
+      "path_entropy": 5.710498728835025,
+      "query_length": 66,
+      "header_count": 9,
+      "ua_length": 10,
+      "body_length": 0,
+      "is_tls": 0,
+      "dst_port": 8080
+    }
+  },
+  {
+    "request_id": "req_1721809_1767278259660000",
+    "decision": "approved",
+    "timestamp": "2026-01-01T18:33:38.859166",
+    "admin_id": "local",
+    "admin_notes": "test",
+    "waf_type": null,
+    "rule_id": null,
+    "rule_file": null,
+    "approved_rule_file": null,
+    "rejected_rule_file": null,
+    "anomaly_score": 0.8999999999999999,
+    "reasons": [
+      "High path entropy (5.71)",
+      "Long query string (66)"
+    ],
+    "features": {
+      "path_entropy": 5.710498728835025,
+      "query_length": 66,
+      "header_count": 9,
+      "ua_length": 10,
+      "body_length": 0,
+      "is_tls": 0,
+      "dst_port": 8080
+    }
+  },
+  {
+    "request_id": "req_1721809_1767278259660000",
+    "decision": "approved",
+    "timestamp": "2026-01-01T18:33:50.409815",
+    "admin_id": "ADM_001",
+    "admin_notes": "Custom admin notes here",
+    "waf_type": null,
+    "rule_id": null,
+    "rule_file": null,
+    "approved_rule_file": null,
+    "rejected_rule_file": null,
+    "anomaly_score": 0.8999999999999999,
+    "reasons": [
+      "High path entropy (5.71)",
+      "Long query string (66)"
+    ],
+    "features": {
+      "path_entropy": 5.710498728835025,
+      "query_length": 66,
+      "header_count": 9,
+      "ua_length": 10,
+      "body_length": 0,
+      "is_tls": 0,
+      "dst_port": 8080
+    }
+  },
+  {
+    "request_id": "req_1721809_1767278259660000",
+    "decision": "approved",
+    "timestamp": "2026-01-01T18:34:02.851205",
+    "admin_id": "local",
+    "admin_notes": "test",
+    "waf_type": null,
+    "rule_id": null,
+    "rule_file": null,
+    "approved_rule_file": null,
+    "rejected_rule_file": null,
+    "anomaly_score": 0.8999999999999999,
+    "reasons": [
+      "High path entropy (5.71)",
+      "Long query string (66)"
+    ],
+    "features": {
+      "path_entropy": 5.710498728835025,
+      "query_length": 66,
+      "header_count": 9,
+      "ua_length": 10,
+      "body_length": 0,
+      "is_tls": 0,
+      "dst_port": 8080
+    }
+  },
+  {
+    "request_id": "req_1721809_1767278259660000",
+    "decision": "approved",
+    "timestamp": "2026-01-01T18:34:08.249307",
+    "admin_id": "local",
+    "admin_notes": "test",
+    "waf_type": null,
+    "rule_id": null,
+    "rule_file": null,
+    "approved_rule_file": null,
+    "rejected_rule_file": null,
+    "anomaly_score": 0.8999999999999999,
+    "reasons": [
+      "High path entropy (5.71)",
+      "Long query string (66)"
+    ],
+    "features": {
+      "path_entropy": 5.710498728835025,
+      "query_length": 66,
+      "header_count": 9,
+      "ua_length": 10,
+      "body_length": 0,
+      "is_tls": 0,
+      "dst_port": 8080
+    }
+  },
+  {
+    "request_id": "req_1721809_1767278259660000",
+    "decision": "approved",
+    "timestamp": "2026-01-01T18:41:21.369568",
+    "admin_id": "ADM_001",
+    "admin_notes": "Custom admin notes here",
+    "waf_type": null,
+    "rule_id": null,
+    "rule_file": null,
+    "approved_rule_file": null,
+    "rejected_rule_file": null,
+    "anomaly_score": 0.8999999999999999,
+    "reasons": [
+      "High path entropy (5.71)",
+      "Long query string (66)"
+    ],
+    "features": {
+      "path_entropy": 5.710498728835025,
+      "query_length": 66,
+      "header_count": 9,
+      "ua_length": 10,
+      "body_length": 0,
+      "is_tls": 0,
+      "dst_port": 8080
+    }
+  },
+  {
+    "request_id": "req_1721809_1767278259660000",
+    "decision": "approved",
+    "timestamp": "2026-01-01T18:47:09.652270",
+    "admin_id": "ADM_001",
+    "admin_notes": "Custom admin notes here",
+    "waf_type": null,
+    "rule_id": null,
+    "rule_file": null,
+    "approved_rule_file": null,
+    "rejected_rule_file": null,
+    "anomaly_score": 0.8999999999999999,
+    "reasons": [
+      "High path entropy (5.71)",
+      "Long query string (66)"
+    ],
+    "features": {
+      "path_entropy": 5.710498728835025,
+      "query_length": 66,
+      "header_count": 9,
+      "ua_length": 10,
+      "body_length": 0,
+      "is_tls": 0,
+      "dst_port": 8080
+    }
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "method": "POST",
+  "model": "csic_rf_model",
+  "request_id": "req_17218011_1767479446705000",
+  "uri": "/login-xss",
+  "timestamp": "2026-01-03 22:30:46",
+  "client_ip": "172.18.0.11",
+  "prediction": "1",
+  "reason": "malicious_payload_detected",
+  "confidence": 0.85
+}

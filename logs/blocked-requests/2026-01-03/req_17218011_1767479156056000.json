@@ -1,0 +1,12 @@
+{
+  "full_url": "http://localhost/api/users?page=1&limit=10",
+  "method": "GET",
+  "uri": "/api/users?page=1&limit=10",
+  "prediction": "phishing",
+  "request_id": "req_17218011_1767479156056000",
+  "timestamp": "2026-01-03 22:25:56",
+  "client_ip": "172.18.0.11",
+  "model": "phishing_rf_model",
+  "reason": "phishing_url_detected",
+  "confidence": 0.85666666666667
+}

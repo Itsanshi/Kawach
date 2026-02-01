@@ -1,0 +1,254 @@
+version: "3.9"
+
+services:
+  crs-waf:
+    image: owasp/modsecurity-crs:nginx
+    container_name: crs-waf
+    ports:
+      - "8443:8443"
+    volumes:
+      - ./nginx/certs:/etc/nginx/certs
+    environment:
+      - BACKEND=http://ml-gateway:8080
+      - PARANOIA=1
+      - ANOMALY_INBOUND=10
+      - ANOMALY_OUTBOUND=4
+      - MODSEC_RULE_ENGINE=DetectionOnly
+      - SSL_CERT=/etc/nginx/certs/server.crt
+      - SSL_CERT_KEY=/etc/nginx/certs/server.key
+    depends_on:
+      - ml-gateway
+    networks:
+      - wafnet
+
+  ml-gateway:
+    build: ./ml-gateway
+    container_name: ml-gateway
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./nginx/lua:/etc/nginx/lua:ro
+      - ./logs:/logs
+    depends_on:
+      feature-extractor:
+        condition: service_healthy
+      dataset-generator:
+        condition: service_healthy
+    networks:
+      - wafnet
+
+
+  # decision-api:
+  #   build: ./decision-api
+  #   container_name: decision-api
+  #   depends_on:
+  #     - redis
+  #   networks:
+  #     - wafnet
+
+  ml-inference-api:
+    build: ./ml-inference-api
+    container_name: ml-inference-api
+    ports:
+      - "9010:9010"
+    volumes:
+      - ./ml-inference-api/models:/app/models
+      - ./ml-inference-api/main.py:/app/main.py
+      - ./ml-inference-api/model_inference.py:/app/model_inference.py
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9010/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 10s
+    networks: [wafnet]
+
+  decision-api:
+    build: ./decision-api
+    container_name: decision-api
+    ports:
+      - "9004:9004"
+    volumes:
+      - ./decision-api/main.py:/app/main.py
+      - ./logs:/logs
+    healthcheck:
+      test: ["CMD", "python", "-c", "import requests; requests.get('http://localhost:9004/health', timeout=1)"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    networks: [wafnet]
+
+  # traffic-ingest:
+  #   build: ./traffic-ingest
+  #   container_name: traffic-ingest
+  #   networks:
+  #     wafnet:
+  #       aliases:
+  #         - traffic-ingest
+
+
+  
+  anomaly-engine:
+    build: ./anomaly-engine
+    container_name: anomaly-engine
+    ports:
+      - "9003:9003"
+    depends_on:
+      decision-api:
+        condition: service_healthy
+    volumes:
+      - ./anomaly-engine/main.py:/app/main.py
+      - ./ml-inference-api/model_inference.py:/app/model_inference.py
+      - ./ml-inference-api/models:/app/models
+    healthcheck:
+      test: ["CMD", "python", "-c", "import requests; requests.get('http://localhost:9003/health', timeout=1)"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    networks: [wafnet]
+
+  feature-extractor:
+    build: ./feature-extractor
+    container_name: feature-extractor
+    depends_on:
+      anomaly-engine:
+        condition: service_healthy
+    ports:
+      - "9002:9002"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import requests; requests.get('http://localhost:9002/health', timeout=1)"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    networks:
+      - wafnet
+
+
+  # feature-extractor:
+  #   build: ./feature-extractor
+  #   container_name: feature-extractor
+  #   depends_on:
+  #     - anomaly-engine
+  #   networks:
+  #     - wafnet
+
+
+  redis:
+    image: redis:7
+    container_name: decision-cache
+    networks:
+      - wafnet
+
+  backend:
+    image: hashicorp/http-echo
+    container_name: backend
+    command: ["-text=Backend response OK"]
+    networks:
+      - wafnet
+
+  # Zeek Monitor - Passive traffic analysis
+  zeek-monitor:
+    build: ./zeek-monitor
+    container_name: zeek-monitor
+    volumes:
+      - ./logs/zeek-logs:/logs/zeek-logs
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    network_mode: "service:ml-gateway"  # Mirror ml-gateway traffic
+    depends_on:
+      - ml-gateway
+
+  # Async Inference Service - DDoS and PortScan detection using Zeek flow features
+  async-inference:
+    build: ./async-inference
+    container_name: async-inference
+    ports:
+      - "9008:9008"
+    volumes:
+      - ./logs:/logs
+      - ./ml-inference-api/models:/app/models
+    depends_on:
+      - zeek-monitor
+    networks:
+      - wafnet
+  
+  # Correlation Service - Matches Zeek logs with blocked requests
+  correlation-service:
+    build: ./correlation-service
+    container_name: correlation-service
+    volumes:
+      - ./logs:/logs
+    depends_on:
+      - zeek-monitor
+      - decision-api
+    networks:
+      - wafnet
+  
+  # Rule Generation Service - WAF-agnostic rule generator
+  rule-generation-service:
+    build: ./rule-generation-service
+    container_name: rule-generation-service
+    ports:
+      - "9005:9005"
+    volumes:
+      - ./logs:/logs
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+    depends_on:
+      - correlation-service
+    networks:
+      - wafnet
+  
+  # Admin API - Rule approval and management
+  admin-api:
+    build: ./admin-api
+    container_name: admin-api
+    ports:
+      - "9006:9006"
+    volumes:
+      - ./logs:/logs
+    depends_on:
+      - rule-generation-service
+    networks:
+      - wafnet
+
+  # Dataset Generator - Creates ML training datasets from live requests
+  dataset-generator:
+    build: ./dataset-generator
+    container_name: dataset-generator
+    ports:
+      - "9007:9007"
+    volumes:
+      - ./logs:/logs
+    healthcheck:
+      test: ["CMD", "python", "-c", "import requests; requests.get('http://localhost:9007/health', timeout=1)"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    networks:
+      - wafnet
+
+  # Model Retrain API - Retrain ML models on collected datasets
+  model-retrain-api:
+    build: ./model-retrain-api
+    container_name: model-retrain-api
+    ports:
+      - "9011:9011"
+    environment:
+      - RETRAINING_ENABLED=false  # Set to 'true' to enable model retraining
+    volumes:
+      - ./logs:/logs
+      - ./ml-inference-api/models:/app/models
+    depends_on:
+      - dataset-generator
+    networks:
+      - wafnet
+
+networks:
+  wafnet:
+    driver: bridge

@@ -1,0 +1,24 @@
+{
+  "headers": {
+    "cache-control": "",
+    "accept": "*/*",
+    "accept-encoding": "gzip, deflate",
+    "accept-charset": "",
+    "accept-language": "",
+    "host": "localhost:8080",
+    "cookie": "",
+    "content-type": "application/json",
+    "user-agent": "python-requests/2.32.3",
+    "content-length": "54",
+    "pragma": "",
+    "connection": "keep-alive"
+  },
+  "timestamp": "2026-01-02 20:37:38",
+  "client_ip": "172.18.0.1",
+  "body": "{\"name\": \"admin' OR '1'='1\", \"email\": \"test@test.com\"}",
+  "request_id": "req_1721801_1767386258767000",
+  "uri": "/api/users",
+  "body_length": 54,
+  "method": "POST",
+  "classification": "normal"
+}

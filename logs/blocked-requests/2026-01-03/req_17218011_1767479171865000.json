@@ -1,0 +1,1 @@
+{"full_url":"http:\/\/localhost\/api\/login","method":"POST","uri":"\/api\/login","prediction":"phishing","request_id":"req_17218011_1767479171865000","timestamp":"2026-01-03 22:26:12","client_ip":"172.18.0.11","model":"phishing_rf_model","reason":"phishing_url_detected","confidence":0.88666666666667}

@@ -1,0 +1,20 @@
+{
+  "request_id": "req_1721801_1767382318254000",
+  "timestamp": "2026-01-02T19:31:58.313112",
+  "anomaly_score": 0.6,
+  "reasons": [
+    "High path entropy (3.10)"
+  ],
+  "features": {
+    "path_entropy": 3.0957952550009344,
+    "query_length": 0,
+    "header_count": 5,
+    "ua_length": 22,
+    "body_length": 0,
+    "is_tls": 0,
+    "dst_port": 8080,
+    "client_ip": "172.18.0.7"
+  },
+  "client_ip": "172.18.0.7",
+  "status": "allowed"
+}

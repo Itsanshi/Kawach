@@ -1,0 +1,24 @@
+{
+  "body_length": 125,
+  "headers": {
+    "connection": "close",
+    "host": "localhost",
+    "pragma": "",
+    "cache-control": "",
+    "accept": "application/json",
+    "accept-encoding": "gzip, deflate, br",
+    "content-length": "125",
+    "accept-charset": "",
+    "user-agent": "PostmanRuntime/7.37.3",
+    "accept-language": "",
+    "cookie": "",
+    "content-type": "application/json"
+  },
+  "client_ip": "172.18.0.11",
+  "timestamp": "2026-01-03 22:30:01",
+  "uri": "/api/login",
+  "method": "POST",
+  "body": "{\n  \"example\": {\n    \"username\": \"john.doe@example.com\",\n    \"password\": \"SecurePassword123!\",\n    \"remember_me\": false\n  }\n}",
+  "request_id": "req_17218011_1767479401412000",
+  "classification": "normal"
+}

@@ -1,0 +1,24 @@
+{
+  "uri": "/?id=1'%20OR%20'1'='1",
+  "headers": {
+    "accept": "*/*",
+    "accept-encoding": "gzip, deflate",
+    "pragma": "",
+    "accept-language": "",
+    "host": "localhost:8080",
+    "cookie": "",
+    "content-type": "",
+    "user-agent": "python-requests/2.32.3",
+    "content-length": "",
+    "connection": "keep-alive",
+    "cache-control": "",
+    "accept-charset": ""
+  },
+  "body": "",
+  "request_id": "req_1721801_1767386431343000",
+  "method": "GET",
+  "client_ip": "172.18.0.1",
+  "body_length": 0,
+  "timestamp": "2026-01-02 20:40:31",
+  "classification": "anomalous"
+}

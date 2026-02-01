@@ -1,0 +1,24 @@
+{
+  "client_ip": "172.18.0.10",
+  "body_length": 0,
+  "uri": "/",
+  "method": "GET",
+  "body": "",
+  "request_id": "req_17218010_1767426117410000",
+  "headers": {
+    "accept": "*/*",
+    "accept-encoding": "",
+    "accept-charset": "",
+    "accept-language": "",
+    "host": "localhost",
+    "cookie": "",
+    "content-type": "",
+    "user-agent": "curl/8.1.2",
+    "pragma": "",
+    "content-length": "",
+    "cache-control": "",
+    "connection": "close"
+  },
+  "timestamp": "2026-01-03 07:41:57",
+  "classification": "normal"
+}

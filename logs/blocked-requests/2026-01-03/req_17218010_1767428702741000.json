@@ -1,0 +1,11 @@
+{
+  "client_ip": "172.18.0.10",
+  "model": "csic_rf_model",
+  "uri": "/",
+  "prediction": "1",
+  "request_id": "req_17218010_1767428702741000",
+  "method": "POST",
+  "reason": "malicious_payload_detected",
+  "confidence": 0.85,
+  "timestamp": "2026-01-03 08:25:02"
+}

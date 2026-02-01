@@ -1,0 +1,24 @@
+{
+  "uri": "/api/search/advanced",
+  "method": "POST",
+  "body": "{\n  \"example\": {\n    \"query\": \"{\\\"$ne\\\": null}\",\n    \"operator\": \"{\\\"$gt\\\": \\\"\\\"}\"\n  }\n}",
+  "request_id": "req_17218011_1767459944817000",
+  "headers": {
+    "accept-encoding": "gzip, deflate, br",
+    "accept-charset": "",
+    "accept-language": "",
+    "host": "localhost",
+    "cookie": "",
+    "content-type": "application/json",
+    "user-agent": "PostmanRuntime/7.37.3",
+    "pragma": "",
+    "cache-control": "",
+    "content-length": "88",
+    "accept": "application/json",
+    "connection": "close"
+  },
+  "timestamp": "2026-01-03 17:05:44",
+  "client_ip": "172.18.0.11",
+  "body_length": 88,
+  "classification": "normal"
+}

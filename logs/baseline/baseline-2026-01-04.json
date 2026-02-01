@@ -1,0 +1,10 @@
+{
+  "total_reviewed": 3,
+  "approved": 3,
+  "rejected": 0,
+  "deployed": 0,
+  "waf_types": {
+    "nginx": 1,
+    "modsecurity": 2
+  }
+}

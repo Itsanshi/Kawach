@@ -1,0 +1,24 @@
+{
+  "uri": "/api/webhook",
+  "method": "POST",
+  "body": "{\n  \"example\": {\n    \"callback_url\": \"http://127.0.0.1:9006/admin/rules/approve\",\n    \"method\": \"POST\"\n  }\n}",
+  "request_id": "req_17218011_1767460167144000",
+  "headers": {
+    "accept-encoding": "gzip, deflate, br",
+    "accept-charset": "",
+    "accept-language": "",
+    "host": "localhost",
+    "cookie": "",
+    "content-type": "application/json",
+    "user-agent": "PostmanRuntime/7.37.3",
+    "pragma": "",
+    "cache-control": "",
+    "content-length": "108",
+    "accept": "application/json",
+    "connection": "close"
+  },
+  "timestamp": "2026-01-03 17:09:27",
+  "client_ip": "172.18.0.11",
+  "body_length": 108,
+  "classification": "normal"
+}

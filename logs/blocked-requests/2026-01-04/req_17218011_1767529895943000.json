@@ -1,0 +1,1 @@
+{"reason":"malicious_payload_detected","request_id":"req_17218011_1767529895943000","model":"csic_rf_model","method":"POST","confidence":0.85,"uri":"\/inline\/inference","timestamp":"2026-01-04 12:31:36","client_ip":"172.18.0.11","prediction":"1"}

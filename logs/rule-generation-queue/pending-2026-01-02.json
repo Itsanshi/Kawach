@@ -1,0 +1,254 @@
+[
+  {
+    "request_id": "req_1721801_1767380667047000",
+    "timestamp": "2026-01-02T19:04:27.079392",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767380667047000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767380667150000",
+    "timestamp": "2026-01-02T19:04:27.172923",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767380667150000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767381354362000",
+    "timestamp": "2026-01-02T19:15:54.386093",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767381354362000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767381354469000",
+    "timestamp": "2026-01-02T19:15:54.494054",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767381354469000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767381532442000",
+    "timestamp": "2026-01-02T19:18:52.463978",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767381532442000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767381532526000",
+    "timestamp": "2026-01-02T19:18:52.544822",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767381532526000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767382317915000",
+    "timestamp": "2026-01-02T19:31:57.950688",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767382317915000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767382318070000",
+    "timestamp": "2026-01-02T19:31:58.104195",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767382318070000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767382780477000",
+    "timestamp": "2026-01-02T19:39:40.494370",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767382780477000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767382780578000",
+    "timestamp": "2026-01-02T19:39:40.602635",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767382780578000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767382789292000",
+    "timestamp": "2026-01-02T19:39:49.310341",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767382789292000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767382789423000",
+    "timestamp": "2026-01-02T19:39:49.444228",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767382789423000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767383686023000",
+    "timestamp": "2026-01-02T19:54:46.047108",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767383686023000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767383686125000",
+    "timestamp": "2026-01-02T19:54:46.152232",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767383686125000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767384681971000",
+    "timestamp": "2026-01-02T20:11:21.991720",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767384681971000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767384682061000",
+    "timestamp": "2026-01-02T20:11:22.087462",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767384682061000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767385550122000",
+    "timestamp": "2026-01-02T20:25:50.140156",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767385550122000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767385550220000",
+    "timestamp": "2026-01-02T20:25:50.234130",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767385550220000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767385595324000",
+    "timestamp": "2026-01-02T20:26:35.337950",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767385595324000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767385595402000",
+    "timestamp": "2026-01-02T20:26:35.426653",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767385595402000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767385672966000",
+    "timestamp": "2026-01-02T20:27:52.978323",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767385672966000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767385673071000",
+    "timestamp": "2026-01-02T20:27:53.098816",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767385673071000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767385718214000",
+    "timestamp": "2026-01-02T20:28:38.228277",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767385718214000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767385718309000",
+    "timestamp": "2026-01-02T20:28:38.333748",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767385718309000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767385937206000",
+    "timestamp": "2026-01-02T20:32:17.231997",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767385937206000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767385937309000",
+    "timestamp": "2026-01-02T20:32:17.332474",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767385937309000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767386258282000",
+    "timestamp": "2026-01-02T20:37:38.299940",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767386258282000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767386258416000",
+    "timestamp": "2026-01-02T20:37:38.439431",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767386258416000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767386302111000",
+    "timestamp": "2026-01-02T20:38:22.134797",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767386302111000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767386302208000",
+    "timestamp": "2026-01-02T20:38:22.234175",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767386302208000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767386314296000",
+    "timestamp": "2026-01-02T20:38:34.340985",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767386314296000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767386314469000",
+    "timestamp": "2026-01-02T20:38:34.501105",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767386314469000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767386431343000",
+    "timestamp": "2026-01-02T20:40:31.368584",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767386431343000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767386431476000",
+    "timestamp": "2026-01-02T20:40:31.514498",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767386431476000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767386547260000",
+    "timestamp": "2026-01-02T20:42:27.276015",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767386547260000.json",
+    "client_ip": "172.18.0.7"
+  },
+  {
+    "request_id": "req_1721801_1767386547344000",
+    "timestamp": "2026-01-02T20:42:27.366015",
+    "score": 0.8999999999999999,
+    "file_path": "/logs/blocked-requests/2026-01-02/req_1721801_1767386547344000.json",
+    "client_ip": "172.18.0.7"
+  }
+]

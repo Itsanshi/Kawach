@@ -1,0 +1,66 @@
+{
+  "request_id": "req_17218011_1767524628396000",
+  "timestamp": "2026-01-04 11:03:49",
+  "correlation_time": "2026-01-04T11:03:52.964042",
+  "inline_detection": {
+    "anomaly_score": null,
+    "reasons": null,
+    "features": null
+  },
+  "zeek_features": {
+    "ts": 1767524629.796329,
+    "uid": "CQ4aRzlZcpYBhLfB4",
+    "id.orig_h": "172.18.0.10",
+    "id.orig_p": 49240,
+    "id.resp_h": "172.18.0.8",
+    "id.resp_p": 9003,
+    "request_id": "req_17218011_1767524628396000",
+    "method": "POST",
+    "host": "anomaly-engine:9003",
+    "uri": "/inline/inference",
+    "user_agent": "PostmanRuntime/7.37.3",
+    "status_code": 200,
+    "response_body_len": 0
+  },
+  "http_log": {
+    "ts": 1767524628.49607,
+    "uid": "CQ4aRzlZcpYBhLfB4",
+    "id.orig_h": "172.18.0.10",
+    "id.orig_p": 49240,
+    "id.resp_h": "172.18.0.8",
+    "id.resp_p": 9003,
+    "trans_depth": 1,
+    "method": "POST",
+    "host": "anomaly-engine:9003",
+    "uri": "/inline/inference",
+    "version": "1.1",
+    "user_agent": "PostmanRuntime/7.37.3",
+    "request_body_len": 1840,
+    "response_body_len": 248,
+    "status_code": 200,
+    "status_msg": "OK",
+    "tags": [],
+    "proxied": [
+      "X-FORWARDED-FOR -> 172.18.0.1"
+    ],
+    "orig_fuids": [
+      "FsgMX522LwCxsgTCN"
+    ],
+    "orig_mime_types": [
+      "text/json"
+    ],
+    "resp_fuids": [
+      "FUlYDB1pR72fUGhoG4"
+    ],
+    "resp_mime_types": [
+      "text/json"
+    ]
+  },
+  "rule_metadata": {
+    "status": "pending_generation",
+    "admin_approved": false,
+    "rule_generated": false,
+    "waf_type": null,
+    "rule_content": null
+  }
+}

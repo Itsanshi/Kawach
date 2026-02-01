@@ -1,0 +1,62 @@
+services:
+  # Kawach Frontend - React Application
+  kawach-frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: kawach-frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - REACT_APP_BACKEND_URL=http://localhost:8000
+      - NODE_ENV=development
+    depends_on:
+      - kawach-backend
+    networks:
+      - wafnet
+
+  # Kawach Backend - FastAPI Application (Master Backend)
+  kawach-backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: kawach-backend
+    ports:
+      - "8000:8000"
+    environment:
+      # Core Services URLs - Using Docker container names on wafnet network
+      - ADMIN_API_URL=http://admin-api:9006
+      - RULE_GEN_API_URL=http://rule-generation-service:9005
+      - ML_API_URL=http://ml-inference-api:9010
+      - ASYNC_INFERENCE_URL=http://async-inference:9008
+      - DATASET_GENERATOR_URL=http://dataset-generator:9007
+      - MODEL_RETRAIN_URL=http://model-retrain-api:9011
+      - DECISION_API_URL=http://decision-api:9004
+      - ANOMALY_ENGINE_URL=http://anomaly-engine:9003
+      - FEATURE_EXTRACTOR_URL=http://feature-extractor:9002
+      # MongoDB (if using within wafnet)
+      - MONGO_URL=mongodb://mongodb:27017
+      - DB_NAME=kawach
+      # Application Settings
+      - ENV=development
+      - LOG_LEVEL=INFO
+      - BACKEND_PORT=8000
+      - CORS_ORIGINS=http://localhost:3000,http://kawach-frontend:3000,http://127.0.0.1:3000
+      # HTTP Client Settings
+      - REQUEST_TIMEOUT=30
+      - MAX_RETRIES=3
+      - RETRY_DELAY=1
+      - CACHE_TTL=300
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    networks:
+      - wafnet
+
+networks:
+  wafnet:
+    external: true
+    name: kawach_wafnet  # The wafnet network from your core services

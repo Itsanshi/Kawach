@@ -1,0 +1,1611 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Kawach Master Backend API",
+    "description": "Central coordinator for Kawach security platform. Provides unified API access to all Kawach microservices including Admin API, Rule Generation, ML Inference, Async Inference (DDoS/PortScan detection), Dataset Generator, and Model Retrain APIs.",
+    "version": "2.0.0",
+    "contact": {
+      "name": "Kawach Team"
+    },
+    "license": {
+      "name": "Proprietary"
+    }
+  },
+  "servers": [
+    {
+      "url": "http://localhost:8000",
+      "description": "Local Development Server"
+    }
+  ],
+  "tags": [
+    {
+      "name": "Admin",
+      "description": "Rule management, approval, deployment, and request monitoring"
+    },
+    {
+      "name": "Rules",
+      "description": "WAF rule generation and management"
+    },
+    {
+      "name": "Models",
+      "description": "ML model management and predictions"
+    },
+    {
+      "name": "System",
+      "description": "System health and status monitoring"
+    },
+    {
+      "name": "Async Inference",
+      "description": "DDoS and PortScan detection via async inference"
+    },
+    {
+      "name": "Datasets",
+      "description": "ML training dataset management"
+    },
+    {
+      "name": "Model Retrain",
+      "description": "ML model retraining and management"
+    }
+  ],
+  "paths": {
+    "/": {
+      "get": {
+        "summary": "Root Endpoint",
+        "description": "Get API information and available endpoints",
+        "responses": {
+          "200": {
+            "description": "API information",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "name": { "type": "string", "example": "Kawach Master Backend" },
+                    "version": { "type": "string", "example": "2.0.0" },
+                    "status": { "type": "string", "example": "operational" },
+                    "endpoints": {
+                      "type": "object",
+                      "additionalProperties": { "type": "string" }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/health": {
+      "get": {
+        "summary": "Health Check",
+        "description": "Simple health check for the master backend",
+        "responses": {
+          "200": {
+            "description": "Health status",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HealthCheckResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/admin/rules/pending": {
+      "get": {
+        "tags": ["Admin"],
+        "summary": "Get Pending Rules",
+        "description": "Retrieve all rules awaiting approval",
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "schema": { "type": "integer", "default": 1, "minimum": 1 }
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "schema": { "type": "integer", "default": 50, "minimum": 1, "maximum": 100 }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of pending rules",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/PendingRulesResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/admin/rules/approved": {
+      "get": {
+        "tags": ["Admin"],
+        "summary": "Get Approved Rules",
+        "description": "Retrieve all approved rules",
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "schema": { "type": "integer", "default": 1 }
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "schema": { "type": "integer", "default": 50 }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of approved rules",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ApprovedRulesResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/admin/rules/{request_id}": {
+      "get": {
+        "tags": ["Admin"],
+        "summary": "Get Rule Details",
+        "description": "Get detailed information about a specific rule",
+        "parameters": [
+          {
+            "name": "request_id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Rule details",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/RuleDetail" }
+              }
+            }
+          },
+          "404": {
+            "description": "Rule not found"
+          }
+        }
+      }
+    },
+    "/api/admin/rules/approve": {
+      "post": {
+        "tags": ["Admin"],
+        "summary": "Approve/Reject Rule",
+        "description": "Approve or reject a pending rule",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/RuleApprovalRequest" }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Approval result",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/RuleApprovalResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/admin/rules/deploy": {
+      "post": {
+        "tags": ["Admin"],
+        "summary": "Deploy Rule",
+        "description": "Deploy an approved rule to target environment",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/RuleDeploymentRequest" }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Deployment result",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/RuleDeploymentResponse" }
+              }
+            }
+          },
+          "403": {
+            "description": "Rule must be approved before deployment"
+          }
+        }
+      }
+    },
+    "/api/admin/statistics": {
+      "get": {
+        "tags": ["Admin"],
+        "summary": "Get Statistics",
+        "description": "Get system statistics and metrics",
+        "responses": {
+          "200": {
+            "description": "System statistics",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/StatisticsResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/admin/requests/blocked": {
+      "get": {
+        "tags": ["Admin"],
+        "summary": "Get Blocked Requests",
+        "description": "List all blocked requests captured for review",
+        "responses": {
+          "200": {
+            "description": "List of blocked requests",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/BlockedRequestsResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/admin/requests/allowed": {
+      "get": {
+        "tags": ["Admin"],
+        "summary": "Get Allowed Requests",
+        "description": "List all allowed requests captured for baselining",
+        "responses": {
+          "200": {
+            "description": "List of allowed requests",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/AllowedRequestsResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/admin/dashboard": {
+      "get": {
+        "tags": ["Admin"],
+        "summary": "Get Dashboard Data",
+        "description": "Get comprehensive dashboard data combining all metrics",
+        "responses": {
+          "200": {
+            "description": "Dashboard data",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/DashboardResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/rules/generate": {
+      "post": {
+        "tags": ["Rules"],
+        "summary": "Generate Rule",
+        "description": "Create a WAF-specific rule from correlated data",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/GenerateRuleRequest" }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Generated rule",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/GenerateRuleResponse" }
+              }
+            }
+          },
+          "404": {
+            "description": "No correlated data found"
+          }
+        }
+      }
+    },
+    "/api/rules/supported-wafs": {
+      "get": {
+        "tags": ["Rules"],
+        "summary": "Get Supported WAFs",
+        "description": "Get list of supported WAF types and their capabilities",
+        "responses": {
+          "200": {
+            "description": "Supported WAFs",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/SupportedWAFsResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/models/available": {
+      "get": {
+        "tags": ["Models"],
+        "summary": "List Available Models",
+        "description": "Get list of available ML models",
+        "responses": {
+          "200": {
+            "description": "Available models",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ModelsListResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/models/{model_name}/info": {
+      "get": {
+        "tags": ["Models"],
+        "summary": "Get Model Info",
+        "description": "Get detailed information about a specific model",
+        "parameters": [
+          {
+            "name": "model_name",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Model information",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ModelInfo" }
+              }
+            }
+          },
+          "404": {
+            "description": "Model not found"
+          }
+        }
+      }
+    },
+    "/api/models/{model_name}/load": {
+      "post": {
+        "tags": ["Models"],
+        "summary": "Load Model",
+        "description": "Load an ML model into memory",
+        "parameters": [
+          {
+            "name": "model_name",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Model loaded successfully"
+          }
+        }
+      }
+    },
+    "/api/models/{model_name}/unload": {
+      "post": {
+        "tags": ["Models"],
+        "summary": "Unload Model",
+        "description": "Unload an ML model from memory",
+        "parameters": [
+          {
+            "name": "model_name",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Model unloaded successfully"
+          }
+        }
+      }
+    },
+    "/api/models/{model_name}/predict": {
+      "post": {
+        "tags": ["Models"],
+        "summary": "Single Prediction",
+        "description": "Make a single prediction using an ML model",
+        "parameters": [
+          {
+            "name": "model_name",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/ModelPredictionRequest" }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Prediction result",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ModelPredictionResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/models/{model_name}/predict-batch": {
+      "post": {
+        "tags": ["Models"],
+        "summary": "Batch Predictions",
+        "description": "Make batch predictions using an ML model",
+        "parameters": [
+          {
+            "name": "model_name",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/ModelBatchPredictionRequest" }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Batch prediction results",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ModelBatchPredictionResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/models/csic/predict": {
+      "post": {
+        "tags": ["Models"],
+        "summary": "CSIC Single Prediction",
+        "description": "Dedicated endpoint for CSIC Random Forest model predictions",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/ModelPredictionRequest" }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Prediction result",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ModelPredictionResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/models/csic/predict-batch": {
+      "post": {
+        "tags": ["Models"],
+        "summary": "CSIC Batch Predictions",
+        "description": "CSIC Random Forest model batch predictions",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/ModelBatchPredictionRequest" }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Batch prediction results",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ModelBatchPredictionResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/async-inference/health": {
+      "get": {
+        "tags": ["Async Inference"],
+        "summary": "Async Inference Health",
+        "description": "Get async inference API health status",
+        "responses": {
+          "200": {
+            "description": "Health status"
+          },
+          "503": {
+            "description": "Service unavailable"
+          }
+        }
+      }
+    },
+    "/api/async-inference/detections/recent": {
+      "get": {
+        "tags": ["Async Inference"],
+        "summary": "Get Recent Detections",
+        "description": "Retrieve recent async detection results for DDoS and PortScan",
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": { "type": "integer", "default": 10, "minimum": 1, "maximum": 100 }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Recent detections",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/RecentDetectionsResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/async-inference/detections/alerts": {
+      "get": {
+        "tags": ["Async Inference"],
+        "summary": "Get Alerts",
+        "description": "Retrieve only attack detections (alerts)",
+        "responses": {
+          "200": {
+            "description": "Alert detections",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/AlertsResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/async-inference/inference/manual": {
+      "post": {
+        "tags": ["Async Inference"],
+        "summary": "Manual Inference",
+        "description": "Trigger inference manually with provided Zeek flow features (for testing)",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/ManualInferenceRequest" }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Inference result",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ManualInferenceResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/datasets/": {
+      "get": {
+        "tags": ["Datasets"],
+        "summary": "List Datasets",
+        "description": "List all available generated datasets",
+        "responses": {
+          "200": {
+            "description": "Available datasets",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/DatasetsListResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/datasets/{date}": {
+      "get": {
+        "tags": ["Datasets"],
+        "summary": "Get Dataset Entries",
+        "description": "Get dataset entries for a specific date with pagination",
+        "parameters": [
+          {
+            "name": "date",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+            "description": "Date in YYYY-MM-DD format"
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": { "type": "integer", "default": 100, "minimum": 1, "maximum": 1000 }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "schema": { "type": "integer", "default": 0, "minimum": 0 }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Dataset entries",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/DatasetEntriesResponse" }
+              }
+            }
+          },
+          "404": {
+            "description": "Dataset not found"
+          }
+        }
+      }
+    },
+    "/api/datasets/log-request": {
+      "post": {
+        "tags": ["Datasets"],
+        "summary": "Log Request",
+        "description": "Log a raw HTTP request for dataset generation",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/LogRequestData" }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Request logged"
+          }
+        }
+      }
+    },
+    "/api/datasets/update-classification": {
+      "post": {
+        "tags": ["Datasets"],
+        "summary": "Update Classification",
+        "description": "Update the classification for a request after decision is made",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/UpdateClassificationRequest" }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Classification updated"
+          },
+          "404": {
+            "description": "Request not found"
+          }
+        }
+      }
+    },
+    "/api/retrain/health": {
+      "get": {
+        "tags": ["Model Retrain"],
+        "summary": "Retrain Health",
+        "description": "Get model retrain API health status",
+        "responses": {
+          "200": {
+            "description": "Health status"
+          },
+          "503": {
+            "description": "Service unavailable"
+          }
+        }
+      }
+    },
+    "/api/retrain/datasets": {
+      "get": {
+        "tags": ["Model Retrain"],
+        "summary": "List Training Datasets",
+        "description": "List datasets available for training",
+        "responses": {
+          "200": {
+            "description": "Training datasets",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/TrainingDatasetsResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/retrain/models": {
+      "get": {
+        "tags": ["Model Retrain"],
+        "summary": "List Trained Models",
+        "description": "List trained models",
+        "responses": {
+          "200": {
+            "description": "Trained models",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/TrainedModelsResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/retrain/csic": {
+      "post": {
+        "tags": ["Model Retrain"],
+        "summary": "Retrain CSIC Model (Async)",
+        "description": "Start a background training job for the CSIC model",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/RetrainRequest" }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Training job started",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/RetrainJobResponse" }
+              }
+            }
+          },
+          "403": {
+            "description": "Retraining is disabled"
+          }
+        }
+      }
+    },
+    "/api/retrain/csic/sync": {
+      "post": {
+        "tags": ["Model Retrain"],
+        "summary": "Retrain CSIC Model (Sync)",
+        "description": "Train synchronously (blocking) - use for smaller datasets",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/RetrainRequest" }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Training completed"
+          },
+          "403": {
+            "description": "Retraining is disabled"
+          }
+        }
+      }
+    },
+    "/api/retrain/status/{job_id}": {
+      "get": {
+        "tags": ["Model Retrain"],
+        "summary": "Get Training Status",
+        "description": "Check the status of a background training job",
+        "parameters": [
+          {
+            "name": "job_id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Training status",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/TrainingJobStatus" }
+              }
+            }
+          },
+          "404": {
+            "description": "Job not found"
+          }
+        }
+      }
+    },
+    "/api/retrain/jobs": {
+      "get": {
+        "tags": ["Model Retrain"],
+        "summary": "List Training Jobs",
+        "description": "List all training jobs (current session)",
+        "responses": {
+          "200": {
+            "description": "Training jobs",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/TrainingJobsResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/retrain/backups": {
+      "get": {
+        "tags": ["Model Retrain"],
+        "summary": "List Backups",
+        "description": "List backups of previous models",
+        "responses": {
+          "200": {
+            "description": "Model backups",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/BackupsResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/retrain/restore/{backup_name}": {
+      "post": {
+        "tags": ["Model Retrain"],
+        "summary": "Restore Backup",
+        "description": "Restore a previous model version",
+        "parameters": [
+          {
+            "name": "backup_name",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Backup restored",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/RestoreBackupResponse" }
+              }
+            }
+          },
+          "404": {
+            "description": "Backup not found"
+          }
+        }
+      }
+    },
+    "/api/retrain/logs": {
+      "get": {
+        "tags": ["Model Retrain"],
+        "summary": "List Training Logs",
+        "description": "List historical training logs",
+        "responses": {
+          "200": {
+            "description": "Training logs",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/TrainingLogsResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/retrain/logs/{job_id}": {
+      "get": {
+        "tags": ["Model Retrain"],
+        "summary": "Get Training Log",
+        "description": "Get detailed log for a specific training job",
+        "parameters": [
+          {
+            "name": "job_id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Training log details",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/TrainingLogDetail" }
+              }
+            }
+          },
+          "404": {
+            "description": "Log not found"
+          }
+        }
+      }
+    },
+    "/api/system/health": {
+      "get": {
+        "tags": ["System"],
+        "summary": "System Health",
+        "description": "Check health of all Kawach services",
+        "responses": {
+          "200": {
+            "description": "System health status",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/SystemHealthResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/system/ready": {
+      "get": {
+        "tags": ["System"],
+        "summary": "Readiness Check",
+        "description": "Readiness check - ensures master backend can reach critical services",
+        "responses": {
+          "200": {
+            "description": "Ready",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/HealthCheckResponse" }
+              }
+            }
+          },
+          "503": {
+            "description": "Not ready"
+          }
+        }
+      }
+    },
+    "/api/system/live": {
+      "get": {
+        "tags": ["System"],
+        "summary": "Liveness Check",
+        "description": "Liveness check - simple check that master backend is running",
+        "responses": {
+          "200": {
+            "description": "Alive",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/HealthCheckResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/system/services/{service_name}": {
+      "get": {
+        "tags": ["System"],
+        "summary": "Service Status",
+        "description": "Get status of a specific service",
+        "parameters": [
+          {
+            "name": "service_name",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": ["admin_api", "rule_generation", "ml_inference", "async_inference", "dataset_generator", "model_retrain", "decision_api", "anomaly_engine", "feature_extractor"]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Service status"
+          },
+          "404": {
+            "description": "Unknown service"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "HealthCheckResponse": {
+        "type": "object",
+        "properties": {
+          "status": { "type": "string" },
+          "service": { "type": "string" }
+        }
+      },
+      "PendingRulesResponse": {
+        "type": "object",
+        "properties": {
+          "count": { "type": "integer" },
+          "rules": {
+            "type": "array",
+            "items": { "type": "object" }
+          }
+        }
+      },
+      "ApprovedRulesResponse": {
+        "type": "object",
+        "properties": {
+          "count": { "type": "integer" },
+          "rules": {
+            "type": "array",
+            "items": { "type": "object" }
+          }
+        }
+      },
+      "RuleDetail": {
+        "type": "object",
+        "properties": {
+          "request_id": { "type": "string" },
+          "timestamp": { "type": "string", "format": "date-time" },
+          "correlation_time": { "type": "string", "format": "date-time" },
+          "inline_detection": { "type": "object" },
+          "zeek_features": { "type": "object" },
+          "rule_metadata": { "type": "object" }
+        }
+      },
+      "RuleApprovalRequest": {
+        "type": "object",
+        "required": ["request_id", "approved", "admin_id"],
+        "properties": {
+          "request_id": { "type": "string" },
+          "approved": { "type": "boolean" },
+          "admin_notes": { "type": "string", "maxLength": 500 },
+          "admin_id": { "type": "string" }
+        }
+      },
+      "RuleApprovalResponse": {
+        "type": "object",
+        "properties": {
+          "request_id": { "type": "string" },
+          "status": { "type": "string" },
+          "message": { "type": "string" }
+        }
+      },
+      "RuleDeploymentRequest": {
+        "type": "object",
+        "required": ["request_id"],
+        "properties": {
+          "request_id": { "type": "string" },
+          "deployment_target": {
+            "type": "string",
+            "enum": ["production", "staging", "testing"],
+            "default": "production"
+          }
+        }
+      },
+      "RuleDeploymentResponse": {
+        "type": "object",
+        "properties": {
+          "request_id": { "type": "string" },
+          "status": { "type": "string" },
+          "deployment_target": { "type": "string" },
+          "message": { "type": "string" }
+        }
+      },
+      "StatisticsResponse": {
+        "type": "object",
+        "properties": {
+          "total_blocked": { "type": "integer" },
+          "rules_generated": { "type": "integer" },
+          "rules_pending": { "type": "integer" },
+          "rules_approved": { "type": "integer" },
+          "rules_rejected": { "type": "integer" },
+          "rules_deployed": { "type": "integer" },
+          "avg_anomaly_score": { "type": "number" },
+          "waf_types": {
+            "type": "object",
+            "additionalProperties": { "type": "integer" }
+          }
+        }
+      },
+      "BlockedRequestsResponse": {
+        "type": "object",
+        "properties": {
+          "count": { "type": "integer" },
+          "requests": {
+            "type": "array",
+            "items": { "type": "object" }
+          }
+        }
+      },
+      "AllowedRequestsResponse": {
+        "type": "object",
+        "properties": {
+          "count": { "type": "integer" },
+          "requests": {
+            "type": "array",
+            "items": { "type": "object" }
+          }
+        }
+      },
+      "DashboardResponse": {
+        "type": "object",
+        "properties": {
+          "overview": { "$ref": "#/components/schemas/DashboardOverview" },
+          "rules": { "$ref": "#/components/schemas/DashboardRules" },
+          "trends": { "$ref": "#/components/schemas/DashboardTrends" },
+          "system": { "$ref": "#/components/schemas/DashboardSystem" }
+        }
+      },
+      "DashboardOverview": {
+        "type": "object",
+        "properties": {
+          "total_blocked": { "type": "integer" },
+          "total_approved": { "type": "integer" },
+          "total_deployed": { "type": "integer" },
+          "avg_score": { "type": "number" },
+          "pending_count": { "type": "integer" }
+        }
+      },
+      "DashboardRules": {
+        "type": "object",
+        "properties": {
+          "pending": { "type": "array", "items": { "type": "object" } },
+          "approved": { "type": "array", "items": { "type": "object" } },
+          "by_waf": { "type": "object" }
+        }
+      },
+      "DashboardTrends": {
+        "type": "object",
+        "properties": {
+          "recent_blocked": { "type": "array", "items": { "type": "object" } },
+          "top_patterns": { "type": "array", "items": { "type": "object" } }
+        }
+      },
+      "DashboardSystem": {
+        "type": "object",
+        "properties": {
+          "supported_wafs": { "type": "array", "items": { "type": "string" } },
+          "health": { "type": "array", "items": { "$ref": "#/components/schemas/ServiceHealth" } }
+        }
+      },
+      "ServiceHealth": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "status": { "type": "string", "enum": ["healthy", "unhealthy", "down"] },
+          "latency_ms": { "type": "integer" },
+          "error": { "type": "string" }
+        }
+      },
+      "GenerateRuleRequest": {
+        "type": "object",
+        "required": ["request_id", "waf_type"],
+        "properties": {
+          "request_id": { "type": "string" },
+          "waf_type": {
+            "type": "string",
+            "enum": ["modsecurity", "nginx", "cloudflare", "aws_waf", "custom"]
+          },
+          "severity": {
+            "type": "string",
+            "enum": ["CRITICAL", "HIGH", "MEDIUM", "LOW"],
+            "default": "HIGH"
+          },
+          "action": {
+            "type": "string",
+            "enum": ["block", "log", "challenge"],
+            "default": "block"
+          }
+        }
+      },
+      "GenerateRuleResponse": {
+        "type": "object",
+        "properties": {
+          "request_id": { "type": "string" },
+          "waf_type": { "type": "string" },
+          "rule_content": { "type": "string" },
+          "rule_id": { "type": "string" },
+          "file_path": { "type": "string" },
+          "status": { "type": "string" }
+        }
+      },
+      "SupportedWAFsResponse": {
+        "type": "object",
+        "properties": {
+          "supported_wafs": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "adapters": { "type": "object" }
+        }
+      },
+      "ModelsListResponse": {
+        "type": "object",
+        "properties": {
+          "models": { "type": "array", "items": { "type": "string" } },
+          "total": { "type": "integer" }
+        }
+      },
+      "ModelInfo": {
+        "type": "object",
+        "properties": {
+          "model_name": { "type": "string" },
+          "loaded": { "type": "boolean" },
+          "features": { "type": "array", "items": { "type": "string" } },
+          "feature_count": { "type": "integer" },
+          "model_type": { "type": "string" },
+          "target_classes": { "type": "array", "items": { "type": "string" } }
+        }
+      },
+      "ModelPredictionRequest": {
+        "type": "object",
+        "required": ["data"],
+        "properties": {
+          "data": {
+            "type": "object",
+            "properties": {
+              "method": { "type": "string" },
+              "url": { "type": "string" },
+              "normalizedURL": { "type": "string" },
+              "payload": { "type": "string" },
+              "headers": { "type": "string" }
+            }
+          }
+        }
+      },
+      "ModelPredictionResponse": {
+        "type": "object",
+        "properties": {
+          "prediction": { "type": "string" },
+          "prediction_encoded": { "type": "integer" },
+          "probabilities": {
+            "type": "object",
+            "additionalProperties": { "type": "number" }
+          },
+          "confidence": { "type": "number" }
+        }
+      },
+      "ModelBatchPredictionRequest": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "array",
+            "items": { "type": "object" }
+          }
+        }
+      },
+      "ModelBatchPredictionResponse": {
+        "type": "object",
+        "properties": {
+          "predictions": {
+            "type": "array",
+            "items": { "$ref": "#/components/schemas/ModelPredictionResponse" }
+          },
+          "total": { "type": "integer" },
+          "success": { "type": "integer" },
+          "failed": { "type": "integer" }
+        }
+      },
+      "RecentDetectionsResponse": {
+        "type": "object",
+        "properties": {
+          "detections": {
+            "type": "array",
+            "items": { "$ref": "#/components/schemas/AsyncDetection" }
+          },
+          "total": { "type": "integer" }
+        }
+      },
+      "AlertsResponse": {
+        "type": "object",
+        "properties": {
+          "alerts": {
+            "type": "array",
+            "items": { "$ref": "#/components/schemas/AsyncDetection" }
+          },
+          "total_alerts": { "type": "integer" }
+        }
+      },
+      "AsyncDetection": {
+        "type": "object",
+        "properties": {
+          "timestamp": { "type": "string", "format": "date-time" },
+          "request_id": { "type": "string" },
+          "uid": { "type": "string" },
+          "source_ip": { "type": "string" },
+          "dest_ip": { "type": "string" },
+          "dest_port": { "type": "integer" },
+          "ddos_detection": { "$ref": "#/components/schemas/DetectionResult" },
+          "portscan_detection": { "$ref": "#/components/schemas/DetectionResult" },
+          "alert": { "type": "boolean" },
+          "inference_type": { "type": "string" }
+        }
+      },
+      "DetectionResult": {
+        "type": "object",
+        "properties": {
+          "prediction": { "type": "string" },
+          "confidence": { "type": "number" },
+          "probabilities": {
+            "type": "object",
+            "additionalProperties": { "type": "number" }
+          },
+          "is_attack": { "type": "boolean" }
+        }
+      },
+      "ManualInferenceRequest": {
+        "type": "object",
+        "required": ["features"],
+        "properties": {
+          "features": {
+            "type": "object",
+            "description": "Zeek flow features for inference"
+          }
+        }
+      },
+      "ManualInferenceResponse": {
+        "type": "object",
+        "properties": {
+          "ddos_detection": { "$ref": "#/components/schemas/DetectionResult" },
+          "portscan_detection": { "$ref": "#/components/schemas/DetectionResult" },
+          "alert": { "type": "boolean" }
+        }
+      },
+      "DatasetsListResponse": {
+        "type": "object",
+        "properties": {
+          "datasets": {
+            "type": "array",
+            "items": { "$ref": "#/components/schemas/DatasetInfo" }
+          }
+        }
+      },
+      "DatasetInfo": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "date": { "type": "string" },
+          "rows": { "type": "integer" },
+          "path": { "type": "string" },
+          "classification_counts": { "type": "object" }
+        }
+      },
+      "DatasetEntriesResponse": {
+        "type": "object",
+        "properties": {
+          "date": { "type": "string" },
+          "offset": { "type": "integer" },
+          "limit": { "type": "integer" },
+          "count": { "type": "integer" },
+          "data": {
+            "type": "array",
+            "items": { "type": "object" }
+          }
+        }
+      },
+      "LogRequestData": {
+        "type": "object",
+        "required": ["request_id", "method", "uri", "headers"],
+        "properties": {
+          "request_id": { "type": "string" },
+          "timestamp": { "type": "string", "format": "date-time" },
+          "method": { "type": "string" },
+          "uri": { "type": "string" },
+          "body": { "type": "string", "default": "" },
+          "body_length": { "type": "integer", "default": 0 },
+          "headers": { "type": "object" }
+        }
+      },
+      "UpdateClassificationRequest": {
+        "type": "object",
+        "required": ["request_id", "classification"],
+        "properties": {
+          "request_id": { "type": "string" },
+          "classification": {
+            "type": "string",
+            "enum": ["normal", "anomalous"]
+          }
+        }
+      },
+      "TrainingDatasetsResponse": {
+        "type": "object",
+        "properties": {
+          "datasets": {
+            "type": "array",
+            "items": { "$ref": "#/components/schemas/TrainingDatasetInfo" }
+          },
+          "total_datasets": { "type": "integer" },
+          "total_samples": { "type": "integer" }
+        }
+      },
+      "TrainingDatasetInfo": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "date": { "type": "string" },
+          "rows": { "type": "integer" },
+          "path": { "type": "string" },
+          "classification_counts": { "type": "object" }
+        }
+      },
+      "TrainedModelsResponse": {
+        "type": "object",
+        "properties": {
+          "models": {
+            "type": "array",
+            "items": { "$ref": "#/components/schemas/TrainedModelInfo" }
+          }
+        }
+      },
+      "TrainedModelInfo": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "file": { "type": "string" },
+          "size_bytes": { "type": "integer" },
+          "modified_at": { "type": "string", "format": "date-time" },
+          "metadata": { "type": "object" }
+        }
+      },
+      "RetrainRequest": {
+        "type": "object",
+        "properties": {
+          "model_name": { "type": "string", "default": "csic_rf_model" },
+          "dataset_dates": {
+            "type": "array",
+            "items": { "type": "string" },
+            "nullable": true
+          },
+          "test_size": { "type": "number", "default": 0.2 },
+          "n_estimators": { "type": "integer", "default": 100 },
+          "random_state": { "type": "integer", "default": 42 },
+          "min_samples": { "type": "integer", "default": 100 }
+        }
+      },
+      "RetrainJobResponse": {
+        "type": "object",
+        "properties": {
+          "job_id": { "type": "string" },
+          "status": { "type": "string" },
+          "message": { "type": "string" }
+        }
+      },
+      "TrainingJobStatus": {
+        "type": "object",
+        "properties": {
+          "job_id": { "type": "string" },
+          "model_name": { "type": "string" },
+          "status": {
+            "type": "string",
+            "enum": ["pending", "running", "completed", "failed"]
+          },
+          "started_at": { "type": "string", "format": "date-time" },
+          "completed_at": { "type": "string", "format": "date-time" },
+          "samples_used": { "type": "integer" },
+          "accuracy": { "type": "number" },
+          "error": { "type": "string" },
+          "metrics": { "type": "object" }
+        }
+      },
+      "TrainingJobsResponse": {
+        "type": "object",
+        "properties": {
+          "jobs": {
+            "type": "array",
+            "items": { "type": "object" }
+          },
+          "total": { "type": "integer" }
+        }
+      },
+      "BackupsResponse": {
+        "type": "object",
+        "properties": {
+          "backups": {
+            "type": "array",
+            "items": { "$ref": "#/components/schemas/ModelBackupInfo" }
+          }
+        }
+      },
+      "ModelBackupInfo": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "file": { "type": "string" },
+          "size_bytes": { "type": "integer" },
+          "created_at": { "type": "string", "format": "date-time" }
+        }
+      },
+      "RestoreBackupResponse": {
+        "type": "object",
+        "properties": {
+          "status": { "type": "string" },
+          "backup_name": { "type": "string" },
+          "model_name": { "type": "string" },
+          "message": { "type": "string" }
+        }
+      },
+      "TrainingLogsResponse": {
+        "type": "object",
+        "properties": {
+          "logs": {
+            "type": "array",
+            "items": { "$ref": "#/components/schemas/TrainingLogSummary" }
+          }
+        }
+      },
+      "TrainingLogSummary": {
+        "type": "object",
+        "properties": {
+          "job_id": { "type": "string" },
+          "model_name": { "type": "string" },
+          "completed_at": { "type": "string", "format": "date-time" },
+          "accuracy": { "type": "number" },
+          "samples_used": { "type": "integer" }
+        }
+      },
+      "TrainingLogDetail": {
+        "type": "object",
+        "properties": {
+          "job_id": { "type": "string" },
+          "model_name": { "type": "string" },
+          "started_at": { "type": "string", "format": "date-time" },
+          "completed_at": { "type": "string", "format": "date-time" },
+          "samples_used": { "type": "integer" },
+          "accuracy": { "type": "number" },
+          "classification_report": { "type": "object" },
+          "confusion_matrix": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": { "type": "integer" }
+            }
+          },
+          "parameters": { "type": "object" }
+        }
+      },
+      "SystemHealthResponse": {
+        "type": "object",
+        "properties": {
+          "status": { "type": "string", "enum": ["healthy", "degraded", "unhealthy"] },
+          "timestamp": { "type": "string", "format": "date-time" },
+          "services": {
+            "type": "array",
+            "items": { "$ref": "#/components/schemas/ServiceHealth" }
+          },
+          "healthy_count": { "type": "integer" },
+          "total_services": { "type": "integer" }
+        }
+      }
+    }
+  }
+}

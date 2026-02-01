@@ -1,0 +1,7 @@
+Method,User-Agent,Pragma,Cache-Control,Accept,Accept-encoding,Accept-charset,language,host,cookie,content-type,connection,length,content,classification,URL
+POST,PostmanRuntime/7.37.3,,,application/json,"gzip, deflate, br",,,localhost,,application/json,close,83,"{
+  ""example"": {
+    ""user_id"": ""../../../etc/passwd"",
+    ""action"": ""delete""
+  }
+}",normal,/api/user/delete

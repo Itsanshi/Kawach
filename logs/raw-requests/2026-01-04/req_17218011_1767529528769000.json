@@ -1,0 +1,24 @@
+{
+  "body": "{\n  \"example\": {\n    \"user_id\": \"../../../etc/passwd\",\n    \"action\": \"delete\"\n  }\n}",
+  "request_id": "req_17218011_1767529528769000",
+  "headers": {
+    "cookie": "",
+    "content-type": "application/json",
+    "connection": "close",
+    "host": "localhost",
+    "pragma": "",
+    "cache-control": "",
+    "accept": "application/json",
+    "accept-encoding": "gzip, deflate, br",
+    "content-length": "83",
+    "accept-charset": "",
+    "user-agent": "PostmanRuntime/7.37.3",
+    "accept-language": ""
+  },
+  "body_length": 83,
+  "client_ip": "172.18.0.11",
+  "timestamp": "2026-01-04 12:25:29",
+  "uri": "/api/user/delete",
+  "method": "POST",
+  "classification": "normal"
+}

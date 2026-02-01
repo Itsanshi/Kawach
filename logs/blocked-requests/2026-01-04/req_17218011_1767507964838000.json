@@ -1,0 +1,1 @@
+{"timestamp":"2026-01-04 06:26:05","uri":"\/login-xss","prediction":"1","reason":"malicious_payload_detected","request_id":"req_17218011_1767507964838000","method":"POST","model":"csic_rf_model","client_ip":"172.18.0.11","confidence":0.85}

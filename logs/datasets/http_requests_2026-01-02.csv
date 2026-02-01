@@ -1,0 +1,1656 @@
+Method,User-Agent,Pragma,Cache-Control,Accept,Accept-encoding,Accept-charset,language,host,cookie,content-type,connection,length,content,classification,URL
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,36,user=admin&password=correct_password,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,45,user=admin%27+OR+%271%27%3D%271&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,45,user=admin%27+OR+%271%27%3D%271&password=test,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,21,user=admin' OR '1'='1,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,3,a=b,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,21,user=admin' OR '1'='1,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,curl/8.1.2,,,*/*,,,,localhost:8080,,,,0,,normal,/
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,53,"{""username"":""admin"",""password"":""test\"" OR \""1\""=\""1""}",normal,/api/login
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,47,"{""username"":""admin OR 1=1--"",""password"":""test""}",normal,/api/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,21,user=admin' OR '1'='1,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,curl/8.1.2,,,*/*,,,,localhost:8080,,,,0,,normal,/
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,53,"{""username"":""admin"",""password"":""test\"" OR \""1\""=\""1""}",normal,/api/login
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,47,"{""username"":""admin OR 1=1--"",""password"":""test""}",normal,/api/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,21,user=admin' OR '1'='1,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,curl/8.1.2,,,*/*,,,,localhost:8080,,,,0,,normal,/
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,53,"{""username"":""admin"",""password"":""test\"" OR \""1\""=\""1""}",normal,/api/login
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,47,"{""username"":""admin OR 1=1--"",""password"":""test""}",normal,/api/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,21,user=admin' OR '1'='1,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,curl/8.1.2,,,*/*,,,,localhost:8080,,,,0,,normal,/
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,53,"{""username"":""admin"",""password"":""test\"" OR \""1\""=\""1""}",normal,/api/login
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,47,"{""username"":""admin OR 1=1--"",""password"":""test""}",normal,/api/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,21,user=admin' OR '1'='1,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,curl/8.1.2,,,*/*,,,,localhost:8080,,,,0,,normal,/
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,53,"{""username"":""admin"",""password"":""test\"" OR \""1\""=\""1""}",normal,/api/login
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,47,"{""username"":""admin OR 1=1--"",""password"":""test""}",normal,/api/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,21,user=admin' OR '1'='1,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,curl/8.1.2,,,*/*,,,,localhost:8080,,,,0,,normal,/
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,53,"{""username"":""admin"",""password"":""test\"" OR \""1\""=\""1""}",normal,/api/login
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,47,"{""username"":""admin OR 1=1--"",""password"":""test""}",normal,/api/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,21,user=admin' OR '1'='1,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,curl/8.1.2,,,*/*,,,,localhost:8080,,,,0,,normal,/
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,53,"{""username"":""admin"",""password"":""test\"" OR \""1\""=\""1""}",normal,/api/login
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,47,"{""username"":""admin OR 1=1--"",""password"":""test""}",normal,/api/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,21,user=admin' OR '1'='1,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,curl/8.1.2,,,*/*,,,,localhost:8080,,,,0,,normal,/
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,53,"{""username"":""admin"",""password"":""test\"" OR \""1\""=\""1""}",normal,/api/login
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,47,"{""username"":""admin OR 1=1--"",""password"":""test""}",normal,/api/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,21,user=admin' OR '1'='1,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,curl/8.1.2,,,*/*,,,,localhost:8080,,,,0,,normal,/
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,53,"{""username"":""admin"",""password"":""test\"" OR \""1\""=\""1""}",normal,/api/login
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,47,"{""username"":""admin OR 1=1--"",""password"":""test""}",normal,/api/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,21,user=admin' OR '1'='1,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,curl/8.1.2,,,*/*,,,,localhost:8080,,,,0,,normal,/
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,53,"{""username"":""admin"",""password"":""test\"" OR \""1\""=\""1""}",normal,/api/login
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,47,"{""username"":""admin OR 1=1--"",""password"":""test""}",normal,/api/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,21,user=admin' OR '1'='1,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,curl/8.1.2,,,*/*,,,,localhost:8080,,,,0,,normal,/
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,53,"{""username"":""admin"",""password"":""test\"" OR \""1\""=\""1""}",normal,/api/login
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,47,"{""username"":""admin OR 1=1--"",""password"":""test""}",normal,/api/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,21,user=admin' OR '1'='1,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,curl/8.1.2,,,*/*,,,,localhost:8080,,,,0,,normal,/
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,53,"{""username"":""admin"",""password"":""test\"" OR \""1\""=\""1""}",normal,/api/login
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,47,"{""username"":""admin OR 1=1--"",""password"":""test""}",normal,/api/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,21,user=admin' OR '1'='1,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,curl/8.1.2,,,*/*,,,,localhost:8080,,,,0,,normal,/
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,53,"{""username"":""admin"",""password"":""test\"" OR \""1\""=\""1""}",normal,/api/login
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,47,"{""username"":""admin OR 1=1--"",""password"":""test""}",normal,/api/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,21,user=admin' OR '1'='1,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,curl/8.1.2,,,*/*,,,,localhost:8080,,,,0,,normal,/
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,53,"{""username"":""admin"",""password"":""test\"" OR \""1\""=\""1""}",normal,/api/login
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,47,"{""username"":""admin OR 1=1--"",""password"":""test""}",normal,/api/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,21,user=admin' OR '1'='1,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,curl/8.1.2,,,*/*,,,,localhost:8080,,,,0,,normal,/
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,53,"{""username"":""admin"",""password"":""test\"" OR \""1\""=\""1""}",normal,/api/login
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,47,"{""username"":""admin OR 1=1--"",""password"":""test""}",normal,/api/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,21,user=admin' OR '1'='1,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,curl/8.1.2,,,*/*,,,,localhost:8080,,,,0,,normal,/
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,53,"{""username"":""admin"",""password"":""test\"" OR \""1\""=\""1""}",normal,/api/login
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,47,"{""username"":""admin OR 1=1--"",""password"":""test""}",normal,/api/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,21,user=admin' OR '1'='1,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,curl/8.1.2,,,*/*,,,,localhost:8080,,,,0,,normal,/
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,53,"{""username"":""admin"",""password"":""test\"" OR \""1\""=\""1""}",normal,/api/login
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,47,"{""username"":""admin OR 1=1--"",""password"":""test""}",normal,/api/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,21,user=admin' OR '1'='1,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,curl/8.1.2,,,*/*,,,,localhost:8080,,,,0,,normal,/
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,53,"{""username"":""admin"",""password"":""test\"" OR \""1\""=\""1""}",normal,/api/login
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,47,"{""username"":""admin OR 1=1--"",""password"":""test""}",normal,/api/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,21,user=admin' OR '1'='1,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,curl/8.1.2,,,*/*,,,,localhost:8080,,,,0,,normal,/
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,53,"{""username"":""admin"",""password"":""test\"" OR \""1\""=\""1""}",normal,/api/login
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,47,"{""username"":""admin OR 1=1--"",""password"":""test""}",normal,/api/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,21,user=admin' OR '1'='1,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,curl/8.1.2,,,*/*,,,,localhost:8080,,,,0,,normal,/
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,53,"{""username"":""admin"",""password"":""test\"" OR \""1\""=\""1""}",normal,/api/login
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,47,"{""username"":""admin OR 1=1--"",""password"":""test""}",normal,/api/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,pending,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,21,user=admin' OR '1'='1,normal,/login
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,35,user=admin' OR '1'='1&password=test,normal,/login
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/x-www-form-urlencoded,keep-alive,30,q=<img src=x onerror=alert(1)>,normal,/search
+POST,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,application/json,keep-alive,54,"{""name"": ""admin' OR '1'='1"", ""email"": ""test@test.com""}",normal,/api/users
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/health
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?id=1'%20OR%20'1'='1
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,anomalous,/?search=%3Cscript%3Ealert('xss')%3C/script%3E
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/etc/passwd
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,python-requests/2.32.3,,,*/*,"gzip, deflate",,,localhost:8080,,,keep-alive,0,,normal,/
+GET,curl/8.1.2,,,*/*,,,,localhost:8080,,,,0,,normal,/
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,53,"{""username"":""admin"",""password"":""test\"" OR \""1\""=\""1""}",normal,/api/login
+POST,curl/8.1.2,,,*/*,,,,localhost:8080,,application/json,,47,"{""username"":""admin OR 1=1--"",""password"":""test""}",normal,/api/login

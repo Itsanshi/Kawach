@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-01-02 20:35:34",
+  "body": "user=admin' OR '1'='1",
+  "request_id": "req_1721801_1767386134217000",
+  "body_length": 21,
+  "method": "POST",
+  "client_ip": "172.18.0.1",
+  "headers": {
+    "accept-charset": "",
+    "accept-language": "",
+    "host": "localhost:8080",
+    "cookie": "",
+    "content-type": "",
+    "user-agent": "python-requests/2.32.3",
+    "pragma": "",
+    "cache-control": "",
+    "content-length": "21",
+    "accept": "*/*",
+    "connection": "keep-alive",
+    "accept-encoding": "gzip, deflate"
+  },
+  "uri": "/login",
+  "classification": "normal"
+}

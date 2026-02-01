@@ -1,0 +1,24 @@
+{
+  "client_ip": "172.18.0.10",
+  "body_length": 32,
+  "uri": "/",
+  "method": "POST",
+  "body": "name=John&email=john@example.com",
+  "request_id": "req_17218010_1767426130619000",
+  "headers": {
+    "accept": "*/*",
+    "accept-encoding": "",
+    "accept-charset": "",
+    "accept-language": "",
+    "host": "localhost",
+    "cookie": "",
+    "content-type": "application/x-www-form-urlencoded",
+    "user-agent": "curl/8.1.2",
+    "pragma": "",
+    "content-length": "32",
+    "cache-control": "",
+    "connection": "close"
+  },
+  "timestamp": "2026-01-03 07:42:10",
+  "classification": "normal"
+}

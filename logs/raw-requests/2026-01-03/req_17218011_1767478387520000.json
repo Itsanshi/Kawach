@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-01-03 22:13:07",
+  "client_ip": "172.18.0.11",
+  "body_length": 185,
+  "method": "POST",
+  "uri": "/api/upload",
+  "headers": {
+    "host": "localhost",
+    "cookie": "",
+    "content-type": "application/json",
+    "user-agent": "PostmanRuntime/7.37.3",
+    "pragma": "",
+    "cache-control": "",
+    "accept": "application/json",
+    "accept-encoding": "gzip, deflate, br",
+    "content-length": "185",
+    "accept-charset": "",
+    "connection": "close",
+    "accept-language": ""
+  },
+  "body": "{\n  \"example\": {\n    \"filename\": \"document.pdf.exe\",\n    \"content\": \"UEsDBAoACAAIAFl6VFYAAAAAAAAAAAAAAAAJABwAY29udGVudC9VVAkAA5x0ZWWcdGVsVXgLAAEE6AMAAAToAwAA\",\n    \"size\": 2048000\n  }\n}",
+  "request_id": "req_17218011_1767478387520000",
+  "classification": "normal"
+}

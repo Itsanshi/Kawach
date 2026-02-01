@@ -1,0 +1,23 @@
+{
+  "request_id": "req_17218011_1767464459434000",
+  "timestamp": "2026-01-03T18:20:59.521116",
+  "anomaly_score": 0.8999999999999999,
+  "reasons": [
+    "High path entropy (4.16)",
+    "Long query string (14)"
+  ],
+  "features": {
+    "path_entropy": 4.1619781796795525,
+    "query_length": 14,
+    "header_count": 10,
+    "ua_length": 21,
+    "body_length": 0,
+    "is_tls": 0,
+    "dst_port": 8080,
+    "client_ip": "172.18.0.10"
+  },
+  "client_ip": "172.18.0.10",
+  "status": "pending_review",
+  "rule_generated": false,
+  "admin_approved": false
+}

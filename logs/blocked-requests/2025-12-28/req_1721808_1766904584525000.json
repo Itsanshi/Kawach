@@ -1,0 +1,21 @@
+{
+  "request_id": "req_1721808_1766904584525000",
+  "timestamp": "2025-12-28T06:49:44.566067",
+  "anomaly_score": 0.8999999999999999,
+  "reasons": [
+    "High path entropy (3.78)",
+    "Long query string (11)"
+  ],
+  "features": {
+    "path_entropy": 3.7849418274376423,
+    "query_length": 11,
+    "header_count": 8,
+    "ua_length": 10,
+    "body_length": 0,
+    "is_tls": 0,
+    "dst_port": 8080
+  },
+  "status": "pending_review",
+  "rule_generated": false,
+  "admin_approved": false
+}

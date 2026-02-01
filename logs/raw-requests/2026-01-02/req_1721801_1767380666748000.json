@@ -1,0 +1,24 @@
+{
+  "body": "",
+  "headers": {
+    "accept-encoding": "gzip, deflate",
+    "accept-charset": "",
+    "accept-language": "",
+    "host": "localhost:8080",
+    "cookie": "",
+    "content-type": "",
+    "user-agent": "python-requests/2.32.3",
+    "pragma": "",
+    "cache-control": "",
+    "content-length": "",
+    "accept": "*/*",
+    "connection": "keep-alive"
+  },
+  "uri": "/health",
+  "body_length": 0,
+  "method": "GET",
+  "timestamp": "2026-01-02 19:04:26",
+  "client_ip": "172.18.0.1",
+  "request_id": "req_1721801_1767380666748000",
+  "classification": "normal"
+}

@@ -1,0 +1,24 @@
+{
+  "uri": "/api/data",
+  "method": "POST",
+  "body": "{\n  \"example\": {\n    \"description\": \"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua...\"\n  }\n}",
+  "request_id": "req_17218011_1767460189748000",
+  "headers": {
+    "accept-encoding": "gzip, deflate, br",
+    "accept-charset": "",
+    "accept-language": "",
+    "host": "localhost",
+    "cookie": "",
+    "content-type": "application/json",
+    "user-agent": "PostmanRuntime/7.37.3",
+    "pragma": "",
+    "cache-control": "",
+    "content-length": "169",
+    "accept": "application/json",
+    "connection": "close"
+  },
+  "timestamp": "2026-01-03 17:09:49",
+  "client_ip": "172.18.0.11",
+  "body_length": 169,
+  "classification": "normal"
+}

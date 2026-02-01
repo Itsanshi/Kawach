@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-01-04T01:04:31.510695",
+  "request_id": "flow_C5cP2e2tpMKHM2sHK2",
+  "uid": "C5cP2e2tpMKHM2sHK2",
+  "source_ip": "unknown",
+  "dest_ip": "unknown",
+  "dest_port": 8080,
+  "ddos_detection": {
+    "prediction": "0",
+    "confidence": 1.0,
+    "probabilities": {
+      "0": 1.0,
+      "1": 0.0
+    },
+    "is_attack": false
+  },
+  "portscan_detection": {
+    "prediction": "0",
+    "confidence": 0.97,
+    "probabilities": {
+      "0": 0.97,
+      "1": 0.03
+    },
+    "is_attack": false
+  },
+  "alert": false,
+  "inference_type": "async"
+}
